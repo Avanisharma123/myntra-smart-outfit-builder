@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White Linen Shirt",
+    "category": "Top",
+    "occasion": "Office",
+    "price": 1299,
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500"
+  },
+  {
+    "id": 2,
+    "name": "Oversized Graphic Tee",
+    "category": "Top",
+    "occasion": "Casual",
+    "price": 799,
+    "sizes": ["S", "M", "L"],
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+  },
+  {
+    "id": 3,
+    "name": "Embroidered Silk Kurta",
+    "category": "Top",
+    "occasion": "Ethnic",
+    "price": 2499,
+    "sizes": ["M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500"
+  },
+  {
+    "id": 4,
+    "name": "Satin Sequined Party Top",
+    "category": "Top",
+    "occasion": "Party",
+    "price": 1599,
+    "sizes": ["S", "M", "L"],
+    "image": "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=500"
+  },
+  {
+    "id": 5,
+    "name": "Tailored Beige Chinos",
+    "category": "Bottom",
+    "occasion": "Office",
+    "price": 1699,
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=500"
+  },
+  {
+    "id": 6,
+    "name": "Relaxed Fit Blue Jeans",
+    "category": "Bottom",
+    "occasion": "Casual",
+    "price": 1899,
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500"
+  },
+  {
+    "id": 7,
+    "name": "Ivory Churidar Pajama",
+    "category": "Bottom",
+    "occasion": "Ethnic",
+    "price": 999,
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=500"
+  },
+  {
+    "id": 8,
+    "name": "High-Waist Black Trousers",
+    "category": "Bottom",
+    "occasion": "Party",
+    "price": 1799,
+    "sizes": ["S", "M", "L"],
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500"
+  },
+  {
+    "id": 9,
+    "name": "White Minimalist Sneakers",
+    "category": "Footwear",
+    "occasion": "Casual",
+    "price": 2199,
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500"
+  },
+  {
+    "id": 10,
+    "name": "Tan Leather Loafers",
+    "category": "Footwear",
+    "occasion": "Office",
+    "price": 2699,
+    "sizes": ["M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=500"
+  },
+  {
+    "id": 11,
+    "name": "Gold Embroidered Juttis",
+    "category": "Footwear",
+    "occasion": "Ethnic",
+    "price": 1499,
+    "sizes": ["S", "M", "L"],
+    "image": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=500"
+  },
+  {
+    "id": 12,
+    "name": "Strappy Metallic Heels",
+    "category": "Footwear",
+    "occasion": "Party",
+    "price": 2299,
+    "sizes": ["S", "M", "L"],
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500"
+  }
+]
